@@ -32,7 +32,7 @@ Log out and back in so Docker group permissions apply.
 ## 2) Pull project and configure environment
 
 ```bash
-git clone <your-repo-url> mini-game
+git clone https://github.com/rovanaud/mini-game mini-game
 cd mini-game
 cp .env.example .env
 ```
